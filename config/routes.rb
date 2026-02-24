@@ -1,5 +1,13 @@
 Rails.application.routes.draw do
   resources "companies"
+  # 7 REST routes
+  # get index
+  # get sohw
+  # get new
+  # post create
+  # get edit
+  # patch update
+  # delete destroy
   resources "contacts"
   resources "activities"
   resources "tasks"
